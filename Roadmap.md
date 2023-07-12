@@ -15,6 +15,9 @@
 ## Step 2: Content and Design
 
 1. Template to be used as ref: https://colorlib.com/wp/template/hami/
+Current progress:
+![image](https://github.com/project-start-an/project-start-web/assets/15065571/c2932548-cc93-40b8-94a2-c8b7a1bf1a15)
+
 2. Home page
 
 - Intro layer
